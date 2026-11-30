@@ -1,5 +1,5 @@
 ## Hi there 👋
-My name is Md. Mahfujar Rahman Khan .I am Studying Computer Science and Engineering at North South University .
+My name is Md. Mahfujar Rahman Khan . I am Studying Computer Science and Engineering at North South University .
 <!--
 **shourovkhan99-00/shourovkhan99-00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
