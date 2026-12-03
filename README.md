@@ -1,5 +1,7 @@
 ## Hi there 👋
 My name is Md. Mahfujar Rahman Khan . I am Studying Computer Science and Engineering at North South University .
+
+You think I'm lucky? ... I am the living proof that a nobody can become everything. I don't need a destiny written in the stars. I'll write my own in the dust
 <!--
 **shourovkhan99-00/shourovkhan99-00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
